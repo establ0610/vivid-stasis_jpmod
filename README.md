@@ -1,6 +1,6 @@
 # vivid/stasis 日本語化MOD
-Team Vividstasisよりリリースされているインディーゲーム『vivid/stasis』を日本語化するためのパッチです。<br>
-本MODはTeam Vividstasisより公式に許可を得て作成しています。
+Team Vividstasisよりリリースされているインディーゲーム『vivid/stasis』のオフラインバージョンを日本語化するためのパッチです。<br>
+※本MODはTeam Vividstasisより公式に許可を得て作成しています。
 
 ## 💾 インストール方法
 ※準備中
