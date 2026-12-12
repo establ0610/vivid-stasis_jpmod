@@ -21,6 +21,6 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
   - チュートリアル～Chapter 4まで
   - BetweenSpace（ハザマ）のログ 
 
-### 未対応箇所
+### 未対応箇所（対応予定）
 - ミニゲーム：釣り
 - ストーリーChapter 5以降
