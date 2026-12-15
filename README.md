@@ -1,14 +1,22 @@
 # vivid/stasis 非公式日本語化MOD
-Team Vividstasisよりリリースされているインディーゲーム『vivid/stasis』のオフラインバージョンを日本語化するためのパッチです。<br>
+Team Vividstasisよりリリースされているインディーゲーム『vivid/stasis』のオフラインバージョンを日本語化するためのパッチです。<br><br>
+本MODはオフライン版vivid/stasis専用となり、Steam版vivid/stasisでは動作しません。<br>
+以下のリンクからオフライン版vivid/stasisの入手をお願いします。<br>
+[vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)
 
 ## ⚠️ 免責事項
-- 本MODは有志による非公式のものであり、HajimeliやTeam Vividstasisによる公式のものではございません。開発元へのお問い合わせはご遠慮ください。
+- 本MODは有志による非公式のものであり、[Hajimeli](https://x.com/hajimeli_vs)やTeam Vividstasisによる公式のものではございません。<br>開発元へのお問い合わせはご遠慮ください。
 - 本MODはHajimeliの許可を得て、作成、公開されています。
-- 本MODの利用によって発生した不具合や動作不良について、vivid/stasis日本語化MOD開発チームは一切の責任を負いかねます。自己責任でご利用ください。
-- 誤訳・翻訳抜けなどを発見した場合は、さわよし（X/Twitter: @sawayoshiyt、Discord: @sawayoshi）へご連絡ください。
+- 本MODの利用によって発生した不具合や動作不良について、vivid/stasis日本語化MOD開発チームは一切の責任を負いかねます。<br>自己責任でご利用ください。
+- 誤訳・翻訳抜けなどを発見した場合は、さわよし（X/Twitter: [@sawayoshiyt](https://x.com/sawayoshiyt)、Discord: @sawayoshi）へご連絡ください。
 
-## 💾 インストール方法
-※準備中
+## 💾 インストール手順
+1：「jpmod.exe」を起動し、vivid/stasisオフライン版のインストールフォルダを指定する
+
+2：パッチ完了で導入完了
+
+## アンインストール手順
+1：MODを適用したvivid/stasisオフライン版をフォルダごと削除してください。
 
 ## 📊 翻訳進捗
 ### 対応済み
