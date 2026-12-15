@@ -11,9 +11,15 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
 - 誤訳・翻訳抜けなどを発見した場合は、さわよし（X/Twitter: [@sawayoshiyt](https://x.com/sawayoshiyt)、Discord: @sawayoshi）へご連絡ください。
 
 ## 💾 インストール手順
-1：「jpmod.exe」を起動し、vivid/stasisオフライン版のインストールフォルダを指定する
+1：[vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)より、[オフライン版](https://drive.google.com/file/d/1gsDnb_Fe7H6rtKZiwo631akh0LptB_n8/view)をダウンロード
 
-2：パッチ完了で導入完了
+2：Releasesページより[最新パッチ](https://github.com/establ0610/vivid-stasis_jpmod/releases/)をダウンロード
+
+3：ダウンロードしたZipファイルを展開
+
+4：展開したフォルダ内の「jpmod.exe」を起動し、vivid/stasisオフライン版のインストールフォルダを指定する
+
+5：パッチ完了で導入完了。
 
 ## アンインストール手順
 1：MODを適用したvivid/stasisオフライン版をフォルダごと削除してください。
