@@ -1,6 +1,7 @@
 # vivid/stasis 非公式日本語化MOD
 Team Vividstasisよりリリースされているインディーゲーム『vivid/stasis』のオフラインバージョンを日本語化するためのパッチです。<br><br>
-本MODはオフライン版vivid/stasis専用となり、Steam版vivid/stasisでは動作しません。<br>
+
+※本MODはオフライン版vivid/stasis専用となり、Steam版vivid/stasisでは動作しません。<br>
 以下のリンクからオフライン版vivid/stasisの入手をお願いします。<br>
 [vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)
 
