@@ -5,10 +5,13 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
 以下のリンクからオフライン版vivid/stasisの入手をお願いします。<br>
 [vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)
 
-<img width="640" height="360" alt="1_titlescreen" src="https://github.com/user-attachments/assets/40a1e998-9a31-49d7-a66a-13ceb5cc43a1" />
-<img width="640" height="360" alt="2_mainmenu" src="https://github.com/user-attachments/assets/83b2f149-5959-4d1c-90fd-9b231f108148" />
-<img width="640" height="360" alt="4_story1" src="https://github.com/user-attachments/assets/0e395aa6-4cc7-41a9-8a53-f42733a32e78" />
-<img width="640" height="360" alt="5_story2" src="https://github.com/user-attachments/assets/91572663-d022-4085-aeb7-41c544dd8fc1" />
+<img width="640" height="360" alt="1_titlescreen" src="https://github.com/user-attachments/assets/40a1e998-9a31-49d7-a66a-13ceb5cc43a1" /><br>
+<img width="320" height="180" alt="2_mainmenu" src="https://github.com/user-attachments/assets/83b2f149-5959-4d1c-90fd-9b231f108148" />
+<img width="320" height="180" alt="4_story1" src="https://github.com/user-attachments/assets/0e395aa6-4cc7-41a9-8a53-f42733a32e78" />
+<img width="320" height="180" alt="5_story2" src="https://github.com/user-attachments/assets/91572663-d022-4085-aeb7-41c544dd8fc1" />
+<img width="320" height="180" alt="9_shopmusic" src="https://github.com/user-attachments/assets/afa69927-edf3-4dc6-a537-272a83d46ad1" />
+<img width="320" height="180" alt="7_storyflowchart" src="https://github.com/user-attachments/assets/ef9dd117-ef01-41a9-b9ce-0924ece7e08a" />
+<img width="320" height="180" alt="10_shopoutfit" src="https://github.com/user-attachments/assets/19a0dbb2-82fa-4c1f-9253-e3c4e9b3d49e" />
 
 ## ⚠️ 免責事項
 - 本MODは有志による非公式のものであり、HajimeliやTeam Vividstasisによる公式のものではございません。<br>開発元へのお問い合わせはご遠慮ください。
