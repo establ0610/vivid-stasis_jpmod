@@ -39,3 +39,8 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
 ### 未対応箇所（対応予定）
 - ミニゲーム：釣り
 - ストーリーChapter 5以降
+
+## 関連リンク
+### Team Vividstasis
+- [vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)
+- X/Twitter: [@hajimeli_vs](https://x.com/hajimeli_vs)
