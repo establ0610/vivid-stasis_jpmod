@@ -44,3 +44,7 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
 ### Team Vividstasis
 - [vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)
 - X/Twitter: [@hajimeli_vs](https://x.com/hajimeli_vs)
+
+### Vivids/tasisファンサイト
+- [vivid/stasis 日本語 Wiki](https://wikiwiki.jp/vividstasis/)
+- [シナリオ非公式和訳](https://docs.google.com/spreadsheets/d/1NoEzmmNX8r4QOnhIYMACg3nHMuXr5xhcSiY642JStEg/edit?gid=1708277570#gid=1708277570)
