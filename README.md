@@ -4,6 +4,11 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
 以下のリンクからオフライン版vivid/stasisの入手をお願いします。<br>
 [vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)
 
+<img width="426" height="240" alt="1_titlescreen" src="https://github.com/user-attachments/assets/40a1e998-9a31-49d7-a66a-13ceb5cc43a1" />
+<img width="426" height="240" alt="2_mainmenu" src="https://github.com/user-attachments/assets/83b2f149-5959-4d1c-90fd-9b231f108148" />
+<img width="426" height="240" alt="4_story1" src="https://github.com/user-attachments/assets/0e395aa6-4cc7-41a9-8a53-f42733a32e78" />
+<img width="426" height="240" alt="5_story2" src="https://github.com/user-attachments/assets/91572663-d022-4085-aeb7-41c544dd8fc1" />
+
 ## ⚠️ 免責事項
 - 本MODは有志による非公式のものであり、[Hajimeli](https://x.com/hajimeli_vs)やTeam Vividstasisによる公式のものではございません。<br>開発元へのお問い合わせはご遠慮ください。
 - 本MODはHajimeliの許可を得て、作成、公開されています。
