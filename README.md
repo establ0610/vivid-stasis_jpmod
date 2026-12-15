@@ -11,7 +11,7 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
 <img width="640" height="360" alt="5_story2" src="https://github.com/user-attachments/assets/91572663-d022-4085-aeb7-41c544dd8fc1" />
 
 ## ⚠️ 免責事項
-- 本MODは有志による非公式のものであり、[Hajimeli](https://x.com/hajimeli_vs)やTeam Vividstasisによる公式のものではございません。<br>開発元へのお問い合わせはご遠慮ください。
+- 本MODは有志による非公式のものであり、HajimeliやTeam Vividstasisによる公式のものではございません。<br>開発元へのお問い合わせはご遠慮ください。
 - 本MODはHajimeliの許可を得て、作成、公開されています。
 - 本MODの利用によって発生した不具合や動作不良について、vivid/stasis日本語化MOD開発チームは一切の責任を負いかねます。<br>自己責任でご利用ください。
 - 誤訳・翻訳抜けなどを発見した場合は、さわよし（X/Twitter: [@sawayoshiyt](https://x.com/sawayoshiyt)、Discord: @sawayoshi）へご連絡ください。
@@ -49,7 +49,6 @@ Team Vividstasisよりリリースされているインディーゲーム『vivi
 ## 🔗関連リンク
 ### Team Vividstasis
 - [vivid/stasis 公式サイト](https://www.hajimeli.net/vividstasis)
-- X/Twitter: [@hajimeli_vs](https://x.com/hajimeli_vs)
 
 ### Vivids/tasisファンサイト
 - [vivid/stasis 日本語 Wiki](https://wikiwiki.jp/vividstasis/)
